@@ -18,13 +18,36 @@ import VLazyImage from 'v-lazy-image'
           "
         />
       </div>
-      <figcaption>
+      <!-- <figcaption>
         <h2 class="title">白頭翁 (Chinese bulbul)</h2>
         <p class="subtitle">又名白頭鵯。以果實、昆蟲為主食，無法消化小米、穀類。平均壽命約 8~10 年。</p>
-      </figcaption>
+      </figcaption> -->
     </figure>
+    <div class="lazy-image-description">
+      <strong>上圖程式碼：</strong>
+      <pre><code>&lt;v-lazy-image
+  src="/images/bird_flower.jpg"
+  src-placeholder="https://imagefaker.access.mx.com/375"
+  sizes="100vw"
+  srcset="
+    https://imagefaker.access.mx.com/576 576w, 
+    https://imagefaker.access.mx.com/768 768w, 
+    https://imagefaker.access.mx.com/1024 1024w, 
+    /images/bird_flower.jpg 1200w
+  "
+/&gt;</code></pre>
+      <p>可隨意改變視窗大小，觀察上圖 lazy image 的變化：</p>
+      <ul>
+        <li><strong>src-placeholder：</strong>在原始圖片載入完成前，先顯示低解析度的佔位圖。</li>
+        <li><strong>sizes：</strong>提前告知瀏覽器該圖片在實際網頁排版中所佔據的寬度比例。</li>
+        <li>
+          <strong>srcset：</strong>提供瀏覽器一組有多個視窗尺寸 (w) 的圖片清單，讓瀏覽器根據此時的「視窗寬度」與 sizes 屬性來選擇最適合的圖片。<br/>
+          💡 補充：瀏覽器還會考量<strong>裝置的螢幕像素密度 (DPI / DPR)</strong>，例如平板螢幕寬度是 576w，但裝置的 DPR = 2，則瀏覽器可能會選擇 <code>1024w</code> 的圖片。
+        </li>
+      </ul>
+    </div>
     <div class="article-container">
-      <article>
+      <!-- <article>
         <h2 class="title">外觀</h2>
         <p class="context">
           白頭鵯體長約17到22公分，額至頭頂純黑色而富有光澤，兩眼上方至後枕白色，形成一白色枕環。耳羽後部有一白斑，此白環與白斑在黑色的頭部均極為醒目，老鳥的枕羽(後頭部)更潔白，所以又叫「白頭翁」。
@@ -41,7 +64,7 @@ import VLazyImage from 'v-lazy-image'
         <p class="context">
           以果樹的漿果和種子為主食，並時常飛入果園偷吃果實，還會吃嫩葉嫩芽，尤其是胡蝶蘭的嫩葉嫩芽葉，偶爾啄食昆蟲。
         </p>
-      </article>
+      </article> -->
     </div>
   </section>
 </template>
@@ -120,6 +143,23 @@ figure {
     @include breakpoint.media(lg) {
       width: 100%;
     }
+  }
+}
+.lazy-image-description {
+  padding: 2rem 1rem;
+  @include breakpoint.media(md) {
+    padding: 2rem;
+  }
+  
+  pre {
+    background-color: #1e1e1e;
+    color: #d4d4d4;
+    padding: 1rem;
+    border-radius: 8px;
+    overflow-x: auto;
+    font-size: 14px;
+    line-height: 1.5;
+    margin-top: 0.5rem;
   }
 }
 .article-container {
