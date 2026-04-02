@@ -5,29 +5,30 @@ const props = defineProps({
     default: () => [],
   },
 })
-const changeBurgerIcon = evt => {
-  const icon = document.querySelector('.q-expansion-item__toggle-focus.q-icon.q-focus-helper')
-  icon.classList.toggle('change')
-}
+// const changeBurgerIcon = evt => {
+//   const icon = document.querySelector('.q-expansion-item__toggle-focus.q-icon.q-focus-helper')
+//   icon.classList.toggle('change')
+// }
 </script>
 
 <template>
   <nav class="navbar menu">
-    <q-expansion-item switch-toggle-side expand-icon-toggle @update:model-value="changeBurgerIcon">
+    <!-- <q-expansion-item switch-toggle-side expand-icon-toggle @update:model-value="changeBurgerIcon"> -->
+    <q-expansion-item switch-toggle-side expand-icon-toggle>
       <template v-slot:header>
         <q-item-section>
           <h1 class="site-name">
             <router-link :to="{ name: 'home' }">白頭翁不吃小米</router-link>
           </h1>
         </q-item-section>
-        <q-item-section avatar>
+        <!-- <q-item-section avatar>
           <div class="bird-icon bird-icon-mobile">
             <div class="head head-mobile">
               <div class="eye eye-mobile"></div>
               <div class="beak beak-mobile"></div>
             </div>
           </div>
-        </q-item-section>
+        </q-item-section> -->
       </template>
 
       <q-list>

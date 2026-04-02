@@ -12,12 +12,12 @@ const props = defineProps({
     <h1 class="site-name">
       <router-link :to="{ name: 'home' }">白頭翁不吃小米</router-link>
     </h1>
-    <div class="bird-icon bird-icon-desktop">
+    <!-- <div class="bird-icon bird-icon-desktop">
       <div class="head head-desktop">
         <div class="eye eye-desktop"></div>
         <div class="beak beak-desktop"></div>
       </div>
-    </div>
+    </div> -->
 
     <q-list>
       <template v-for="item in menuItems">
