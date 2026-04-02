@@ -33,7 +33,7 @@ import VLazyImage from 'v-lazy-image'
     https://imagefaker.access.mx.com/576 576w, 
     https://imagefaker.access.mx.com/768 768w, 
     https://imagefaker.access.mx.com/1024 1024w, 
-    /images/bird_flower.jpg 1200w
+    /vue3-lazy-loading/images/bird_flower.jpg 1200w
   "
 /&gt;</code></pre>
       <p>可隨意改變視窗大小，觀察上圖 lazy image 的變化：</p>
