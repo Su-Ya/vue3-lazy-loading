@@ -4,8 +4,13 @@ import VLazyImage from 'v-lazy-image'
 
 <template>
   <div class="photos-page">
-    <h2>50 photos</h2>
-    <div class="photo-wall">
+    <h2>實驗多張圖片的 Lazy Loading 效果</h2>
+    <p>
+      可開啟瀏覽器 DevTools 的 Network 面板選擇 img，上下捲動頁面，觀察圖片分批請求狀況：</p>
+    <ul>
+      <li><strong>50 張圖片的照片牆：</strong>圖片只有在進入瀏覽器可視範圍（Viewport）時才會觸發下載。</li>
+    </ul>
+      <div class="photo-wall">
       <v-lazy-image
         v-for="i in 50"
         :key="i"

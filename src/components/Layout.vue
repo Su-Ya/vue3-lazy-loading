@@ -3,7 +3,7 @@ import Navbar from '@/components/Navbar.vue'
 import Sidebar from '@/components/Sidebar.vue'
 const menuItems = [
   {
-    menuName: 'home',
+    menuName: '多尺寸圖片載入',
     routerName: 'home',
   },
   // {
@@ -11,7 +11,7 @@ const menuItems = [
   //   routerName: 'story',
   // },
   {
-    menuName: 'photos',
+    menuName: '多張圖片載入',
     routerName: 'photos',
   },
   // {
