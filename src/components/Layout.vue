@@ -3,7 +3,7 @@ import Navbar from '@/components/Navbar.vue'
 import Sidebar from '@/components/Sidebar.vue'
 const menuItems = [
   {
-    menuName: '白頭翁的特性',
+    menuName: 'home',
     routerName: 'home',
   },
   // {
@@ -11,7 +11,7 @@ const menuItems = [
   //   routerName: 'story',
   // },
   {
-    menuName: '白頭翁的美照',
+    menuName: 'photos',
     routerName: 'photos',
   },
   // {

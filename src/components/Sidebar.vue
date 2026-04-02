@@ -10,7 +10,7 @@ const props = defineProps({
 <template>
   <div class="sidebar menu">
     <h1 class="site-name">
-      <router-link :to="{ name: 'home' }">白頭翁不吃小米</router-link>
+      <router-link :to="{ name: 'home' }">Lazy Loading</router-link>
     </h1>
     <!-- <div class="bird-icon bird-icon-desktop">
       <div class="head head-desktop">
