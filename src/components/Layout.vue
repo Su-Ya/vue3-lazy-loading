@@ -6,18 +6,18 @@ const menuItems = [
     menuName: '白頭翁的特性',
     routerName: 'home',
   },
-  {
-    menuName: '白頭翁的故事',
-    routerName: 'story',
-  },
+  // {
+  //   menuName: '白頭翁的故事',
+  //   routerName: 'story',
+  // },
   {
     menuName: '白頭翁的美照',
     routerName: 'photos',
   },
-  {
-    menuName: '白頭翁的危機',
-    routerName: 'crisis',
-  },
+  // {
+  //   menuName: '白頭翁的危機',
+  //   routerName: 'crisis',
+  // },
 ]
 </script>
 
