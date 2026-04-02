@@ -1,5 +1,6 @@
 <script setup>
 import VLazyImage from 'v-lazy-image'
+const base = import.meta.env.BASE_URL
 </script>
 
 <template>
@@ -7,15 +8,15 @@ import VLazyImage from 'v-lazy-image'
     <figure>
       <div class="img-container">
         <v-lazy-image
-          src="/images/bird_flower.jpg"
+          :src="`${base}images/bird_flower.jpg`"
           src-placeholder="https://imagefaker.access.mx.com/375"
           sizes="100vw"
-          srcset="
+          :srcset="`
             https://imagefaker.access.mx.com/576 576w, 
             https://imagefaker.access.mx.com/768 768w, 
             https://imagefaker.access.mx.com/1024 1024w, 
-            /images/bird_flower.jpg 1200w
-          "
+            ${base}images/bird_flower.jpg 1200w
+          `"
         />
       </div>
       <!-- <figcaption>
