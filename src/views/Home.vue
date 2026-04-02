@@ -7,11 +7,16 @@ import VLazyImage from 'v-lazy-image'
     <figure>
       <div class="img-container">
         <v-lazy-image
-          src="https://hackmd.io/_uploads/r1Z9JZGfC.png"
-          srcset="https://hackmd.io/_uploads/r1Z9JZGfC.png 576w, https://hackmd.io/_uploads/r1Z9JZGfC.png"
-          src-placeholder="https://fakeimg.pl/375x311/"
-          sizes="(min-width: 576px) 1292px"
-          />
+          src="/images/bird_flower.jpg"
+          src-placeholder="https://imagefaker.access.mx.com/375"
+          sizes="100vw"
+          srcset="
+            https://imagefaker.access.mx.com/576 576w, 
+            https://imagefaker.access.mx.com/768 768w, 
+            https://imagefaker.access.mx.com/1024 1024w, 
+            /images/bird_flower.jpg 1200w
+          "
+        />
       </div>
       <figcaption>
         <h2 class="title">白頭翁 (Chinese bulbul)</h2>
@@ -57,20 +62,21 @@ figure {
 
     .v-lazy-image {
       width: 100%;
+      height: 100%;
+      object-fit: cover;
     }
 
     @include breakpoint.media(sm) {
       aspect-ratio: 1/0.7;
       overflow: hidden;
       .v-lazy-image {
-        transform: scale(1.45);
-        transform-origin: right top;
+        object-position: right top;
       }
     }
     @include breakpoint.media(md) {
       aspect-ratio: 16/9;
       .v-lazy-image {
-        transform-origin: right center;
+        object-position: right center;
       }
     }
   }
